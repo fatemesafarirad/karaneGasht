@@ -1,0 +1,99 @@
+/* ==========================================================================
+   Nilgoon Safar - Responsive Breakpoints
+   Mobile: 320px-767px | Tablet: 768px-1023px | Desktop: 1024px-1439px | Large: 1440px+
+   ========================================================================== */
+
+@media (max-width: 1199px) {
+  .search-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .swap-btn {
+    display: none;
+  }
+  .tours-grid,
+  .offers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .destinations-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .testimonial-card {
+    flex: 0 0 calc((100% - 24px) / 2);
+  }
+}
+
+@media (max-width: 1023px) {
+  .main-nav {
+    display: none;
+  }
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+  .tours-layout,
+  .contact-layout,
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+  .filters-sidebar {
+    position: static;
+    display: none;
+  }
+  .filters-sidebar.open {
+    display: block;
+  }
+  .mobile-filter-toggle {
+    display: inline-flex;
+  }
+  .stats-grid,
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding-inline: 16px;
+  }
+  .section {
+    padding-block: 52px;
+  }
+  .hero-section {
+    min-height: 490px;
+  }
+  .hero-controls {
+    bottom: 92px;
+    left: 16px;
+  }
+  .search-grid {
+    grid-template-columns: 1fr;
+  }
+  .tours-grid,
+  .offers-grid,
+  .benefits-grid,
+  .destinations-grid {
+    grid-template-columns: 1fr;
+  }
+  .testimonial-card {
+    flex: 0 0 100%;
+  }
+  .cart-item {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .cart-item img {
+    width: 100%;
+    height: 160px;
+  }
+  .cta-banner {
+    padding: 36px 24px;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .header-auth-btn {
+    display: none;
+  }
+}

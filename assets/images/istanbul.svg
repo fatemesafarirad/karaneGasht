@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="g_istanbul" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="60%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g_istanbul)"/>
+  <circle cx="650" cy="110" r="70" fill="#ffffff" fill-opacity="0.16"/>
+  <path d="M0 370 Q200 310 400 360 T800 340 L800 500 L0 500 Z" fill="#0f172a" fill-opacity="0.28"/>
+  <path d="M0 420 Q250 380 500 420 T800 400 L800 500 L0 500 Z" fill="#0f172a" fill-opacity="0.45"/>
+  <text x="50%" y="52%" text-anchor="middle" fill="#ffffff" font-family="Tahoma, sans-serif" font-size="44" font-weight="bold" opacity="0.92">استانبول</text>
+</svg>
